@@ -346,7 +346,7 @@ fr:
     expected: Résultat
     missing: "Les comptes de test n'existent pas encore."
     create: Créez-les
-    reset_intro: "Un visiteur a changé un mot de passe ou s'est verrouillé dehors ?"
+    reset_intro: "Un visiteur a changé un mot de passe ou bloqué un compte ?"
     reset: 'Réinitialiser les comptes de test'
     result:
       active: 'Demande le code envoyé par email, puis se connecte'
