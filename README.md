@@ -1,6 +1,6 @@
 # symfony-user-demo
 
-Version: 8.0.47
+Version: 8.0.48
 
 User accounts showcase pages for Symfony
 
