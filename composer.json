@@ -3,7 +3,7 @@
   "description": "User accounts showcase pages for Symfony",
   "type": "library",
   "license": "MIT",
-  "version": "8.0.58",
+  "version": "8.0.59",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyUserDemo\\": "src/"
@@ -19,10 +19,10 @@
     "php": ">=8.5",
     "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-loader": ">=39.0.0",
-    "wexample/symfony-design-system": ">=62.0.0",
+    "wexample/symfony-design-system": ">=63.0.0",
     "wexample/symfony-design-system-demo": ">=15.0.0",
     "wexample/symfony-routing": ">=2.3.0",
-    "wexample/symfony-user": ">=28.0.0",
+    "wexample/symfony-user": ">=29.0.0",
     "wexample/symfony-user-ds": ">=16.0.0",
     "wexample/symfony-mail-ds": ">=2.2.3",
     "wexample/symfony-organization": ">=8.0.0",
